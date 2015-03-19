@@ -4,11 +4,41 @@
 
 # 18th March 2015
 
+## Attendees
+
+Kang Byoung-Sue, Kim Hyun-Tae, Jeon Hyun-Tae, Lee Seung-yeon, Shin Dong-Hwan, Lee Hyung-woo
+
+## Auditor
+
+Kim Hyun-Tae
+
+## Agenda
+
+* Notify about initial project progress
+* Professor commentary about Idea 
+* ETC
+
+## Notify about initial project progress
+
+* About meeting 
+    * Write meeting minute 
+    * must simplify meeting minute  - write Agenda 
+    * Auditor role must rotate 
+    * meeting time in 30~40min
+* About grade 
+    * Our goal is not good quality software. 
+    * Important thing is concept of software engineering process!
+
+## Professor commentary about Idea
+
+* About idea 
+    * Hy-app and counseling app is good but development homepage tool base on drag & drop is difficult
+
 # 19th March 2015
 
 ## Attendees
 
-Lee Seung-yeon
+Kang Byoung-Sue, Kim Hyun-Tae, Jeon Hyun-Tae, Lee Seung-yeon, Shin Dong-Hwan, Lee Hyung-woo
 
 ## Auditor
 
