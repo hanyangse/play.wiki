@@ -1,6 +1,6 @@
 # 목차
-* [18th March 2015](https://github.com/hanyangse/play/wiki/Minutes#18th march 2015)
-* [19th March 2015](https://github.com/hanyangse/play/wiki/Minutes#19th march 2015)
+* [18th March 2015](https://github.com/hanyangse/play/wiki/Minutes#18thMarch2015)
+* [19th March 2015](https://github.com/hanyangse/play/wiki/Minutes#19thMarch2015)
 
 # 18th March 2015
 
