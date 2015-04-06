@@ -60,8 +60,10 @@ Client : HTML5, CSS, Javascript, JQuery
 * Friday PM 05:00
 
 ## Sprint Setting
+
 ### Deriving sprint backlog
 * File reference
+
 ### Sprint daily meeting
 * Monday(online pm 11:00 with google groups)
 * Wednesday(online pm 11:00 with google groups)
