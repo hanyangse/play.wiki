@@ -57,12 +57,12 @@ Client : HTML5, CSS, Javascript, JQuery
     * Simple UX & Search Design for mobile users uncomfortable enter & select 
 
 ## April Meeting Schedule
-*Friday PM 05:00
+* Friday PM 05:00
 
 ## Sprint Setting
-###Deriving sprint backlog
+### Deriving sprint backlog
 * File reference
-###Sprint daily meeting
+### Sprint daily meeting
 * Monday(online pm 11:00 with google groups)
 * Wednesday(online pm 11:00 with google groups)
 * Friday(offline pm 05:00)
