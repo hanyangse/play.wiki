@@ -75,6 +75,50 @@ Client : HTML5, CSS, Javascript, JQuery
 * Sprint Daily Meeting
 * UML(preview)
 
+# 27th March 2015
+
+## Meeting Time, Place
+* March 27, 2015 19:40 to 22:50, 4th floor SMASH Engineering Building 1 Room
+
+## Attendees
+
+Kang Byoung-Sue(PM), Kim Hyun-Tae, Jeon Hyun-Tae, Lee Seung-yeon, Shin Dong-Hwan, Lee Hyung-woo
+
+## Auditor
+
+Jeon Hyun-Tae
+
+## Agenda
+
+* Team Name Decision: Avengers
+* Project Name decision: Lecture Evaluation For SHY Student
+* Project Features a final decision: 
+   The decision to exclude the existing variety of features and only course evaluation system
+
+   * Course Evaluation System: The decision to make in view of the site from the movie rating watchya
+       * Course Evaluation Course evaluation system for real progress only different 
+         from the existing school classmates Hanyang
+       * Rating systems and introducing stats graph
+       * Introducing good (empathy) systems in existing communities
+       * Board (Tip, trade publications, solutions, etc.) introduced
+       * Best 10 show lectures
+       * Hanyang Portal ID to log in, real-name system operating
+       * Web-based (responsive UI) production
+       * Server part-Apache, Mysql use (also to future recrystallization), DB integration, authentication login
+    * Student timetable, library materials Search API issues due to the impossibility
+    * Shuttle information, evaluation restaurants, bulletin boards, chat: Course evaluation system, 
+      only the final decision to be deleted from the function
+    * Electronic Attendance System: Pyŏng-su Kang PM is proposed, 
+      but decided not to issue an error and the complexity of the problem
+
+* XP or Scrum? The final decision to Scrum
+    * Sprint cycle is determined by the second week (PM cycle)
+    * Offline meetings twice a week, on-line (using Google Groups) is determined to 1 week
+* April 1 is determined by the next PM announces opening of the games to classmates
+* Creating a project report is submitted as a skeleton to be
+
+## Next Meeting
+* Creating a project report and presentation PPT (March 31, 2015 18:00 scheduled)
 
 # 19th March 2015
 
