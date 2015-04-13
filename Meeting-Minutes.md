@@ -1,8 +1,52 @@
 # 목차
+* [9th April 2015](https://github.com/hanyangse/play/wiki/Meeting-Minutes#9th-april-2015)
 * [3rd April 2015](https://github.com/hanyangse/play/wiki/Meeting-Minutes#3rd-april-2015)
 * [27th March 2015](https://github.com/hanyangse/play/wiki/Meeting-Minutes#27th-march-2015)
 * [19th March 2015](https://github.com/hanyangse/play/wiki/Meeting-Minutes#19th-march-2015)
 * [18th March 2015](https://github.com/hanyangse/play/wiki/Meeting-Minutes#18th-march-2015)
+
+# 9th April 2015
+
+## Attendees
+
+Kang Byoung-Sue, Kim Hyun-Tae, Jeon Hyun-Tae, Lee Seung-yeon, Shin Dong-Hwan, Lee Hyung-woo
+
+## Auditor
+
+Lee Hyung-Woo
+
+## Agenda
+
+* Decide whether the dailyscrum will be held or not in the exam period
+* Sprint review
+* Specify UI design
+* Make out Sprint backlog
+
+## Decide whether the dailyscrum will be held or not in the exam period
+
+We decided to ignore the dailyscrum in the exam period because of convenience for our team members
+
+## Sprint review
+
+* Facing problem
+   * Hanyang API is not available. How can we certify whether the user is real student or not. 
+   * How to connect Heroku git with git hub.
+* Other opinions
+   * Some idea are needed to make user participate actively for accumulation of the database.
+   * Let us use the heroku service instead of cafe24 hosting service.
+   * Decide whether the latest lecture evaluations will be seen or not.
+   * Reduce the UI target from all device to PC browser.
+   * Domain name is required.
+
+## Specify UI design
+
+* Benchmark the website www.ratemyprofessors.com and watcha.net
+* Log-in page and Sign-in page will be above the main page.
+* Other issues for UI will be written down in the Power point documentation.
+
+## Make out Sprint backlog
+
+Related documentation was uploded to google groups.
 
 # 3rd April 2015
 
