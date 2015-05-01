@@ -4,7 +4,7 @@
 * [27th March 2015](https://github.com/hanyangse/play/wiki/Meeting-Minutes#27th-march-2015)
 * [19th March 2015](https://github.com/hanyangse/play/wiki/Meeting-Minutes#19th-march-2015)
 * [18th March 2015](https://github.com/hanyangse/play/wiki/Meeting-Minutes#18th-march-2015)
-* [1st May 2015](https://github.com/hanyangse/play/wiki/Meeting-Munutes#1st-may-2015)
+* [1st May 2015](https://github.com/hanyangse/play/wiki/Meeting-Minutes#1st-may-2015)
 
 # 1st May 2015
 
