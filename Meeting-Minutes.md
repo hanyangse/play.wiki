@@ -4,6 +4,30 @@
 * [27th March 2015](https://github.com/hanyangse/play/wiki/Meeting-Minutes#27th-march-2015)
 * [19th March 2015](https://github.com/hanyangse/play/wiki/Meeting-Minutes#19th-march-2015)
 * [18th March 2015](https://github.com/hanyangse/play/wiki/Meeting-Minutes#18th-march-2015)
+* [1st May 2015](https://github.com/hanyangse/play/wiki/Meeting-Munutes#1st-may-2015)
+# 1st May 2015
+
+## Attendees
+
+Kang Byoung-Sue, Kim Hyun-Tae, Jeon Hyun-Tae, Lee Seung-yeon, Shin Dong-Hwan
+
+## Auditor
+
+Kim Hyun-Tae
+
+## Agenda
+
+* Make out Sprint backlog
+* Modify SPMP
+
+
+## Make out Sprint backlog
+
+We decide that last Sprint backlog is extended until next friday
+
+## Modify SPMP
+
+Related documentation was uploded to google groups.
 
 # 9th April 2015
 
