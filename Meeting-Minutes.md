@@ -18,7 +18,7 @@ Kim Hyun-Tae
 
 ## Agenda
 
-* Make out Sprint backlog
+* Make Sprint backlog
 * Modify SPMP
 
 
