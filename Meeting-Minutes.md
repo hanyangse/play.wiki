@@ -1,10 +1,11 @@
 # 목차
+* [1st May 2015](https://github.com/hanyangse/play/wiki/Meeting-Minutes#1st-may-2015)
 * [9th April 2015](https://github.com/hanyangse/play/wiki/Meeting-Minutes#9th-april-2015)
 * [3rd April 2015](https://github.com/hanyangse/play/wiki/Meeting-Minutes#3rd-april-2015)
 * [27th March 2015](https://github.com/hanyangse/play/wiki/Meeting-Minutes#27th-march-2015)
 * [19th March 2015](https://github.com/hanyangse/play/wiki/Meeting-Minutes#19th-march-2015)
 * [18th March 2015](https://github.com/hanyangse/play/wiki/Meeting-Minutes#18th-march-2015)
-* [1st May 2015](https://github.com/hanyangse/play/wiki/Meeting-Minutes#1st-may-2015)
+
 
 # 1st May 2015
 
